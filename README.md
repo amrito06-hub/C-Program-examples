@@ -10,3 +10,5 @@
 3. Display
 4. Exit
 ...............Exit.............
+Binary Search tree ( BST )
+Linear Search Tree ( LST )
