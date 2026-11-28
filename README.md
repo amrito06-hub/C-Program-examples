@@ -12,3 +12,8 @@
 ...............Exit.............
 Binary Search tree ( BST )
 Linear Search Tree ( LST )
+
+[  mid = ____1_+_1____    ]
+               2
+
+               M-Way Tree ==> P(pointer) & K(key)
