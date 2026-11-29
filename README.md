@@ -16,4 +16,7 @@ Linear Search Tree ( LST )
 [  mid = ____1_+_1____    ]
                2
 
-               M-Way Tree ==> P(pointer) & K(key)
+               M-Way Tree ==> P(pointer) & K(key)  
+
+DSA - (Data Structure & Algorithm)
+Data structure is set of data and instruction that we can store in organised way in memory so we can use it easily and quickely. Algorithm is step by step instruction of problem .
