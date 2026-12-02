@@ -20,3 +20,12 @@ Linear Search Tree ( LST )
 
 DSA - (Data Structure & Algorithm)
 Data structure is set of data and instruction that we can store in organised way in memory so we can use it easily and quickely. Algorithm is step by step instruction of problem .
+
+STACK.......//////////
+PUSH insertion  ,                        POP delition
+1. top == n-1                            1. if top == -1
+       print "Overflow"                        print "underflow"
+       stop                                    stop
+3. top = top + 1                         2. x = stack [top]
+4. stack [ top ] = x                     3. top = top - 1
+5. stop                                  4. return x
