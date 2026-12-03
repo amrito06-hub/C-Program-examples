@@ -29,3 +29,10 @@ PUSH insertion  ,                        POP delition
 3. top = top + 1                         2. x = stack [top]
 4. stack [ top ] = x                     3. top = top - 1
 5. stop                                  4. return x
+
+
+C Regression coefficient
+1. A bar & B bar
+2. Coefficient of correlation regrassion
+3. Regression X on Y
+4. Regression Y on X
