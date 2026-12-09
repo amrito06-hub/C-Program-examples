@@ -37,3 +37,5 @@ C Regression coefficient
 2. Coefficient of correlation regrassion
 3. Regression X on Y
 4. Regression Y on X
+
+5. 230 + 300    9 December
