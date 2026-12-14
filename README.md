@@ -39,3 +39,6 @@ C Regression coefficient
 4. Regression Y on X
 
 5. 230 + 300    9 December
+
+D F S :- Depth 1st Search
+B F S :- Breadth 1st Search
